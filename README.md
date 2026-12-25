@@ -2,6 +2,11 @@
 
 A lightweight native Android utility (Kotlin + Jetpack Compose) that lists your custom / sideloaded / ADB-installed apps and lets you share their `.apk` files along with clear Android install instructions.
 
+## Download
+
+- **[Download Unpublished-v1.0.0.apk (Latest Release)](https://github.com/Matthew-B549/unpublished/releases/latest/download/Unpublished-v1.0.0.apk)**
+- [View all releases](https://github.com/Matthew-B549/unpublished/releases)
+
 ## Features
 
 - **Auto-detects custom apps** — Separates Dev / ADB and sideloaded apps from Google Play Store, manufacturer stores, and system apps using `PackageManager.getInstallSourceInfo()`.
