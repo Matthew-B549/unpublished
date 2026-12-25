@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized "U" / package upload arrow icon -->
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M34,34 L44,34 L44,60 C44,65.5 48.5,70 54,70 C59.5,70 64,65.5 64,60 L64,34 L74,34 L74,60 C74,71 65,80 54,80 C43,80 34,71 34,60 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L64,36 L58,36 L58,56 L50,56 L50,36 L44,36 Z" />
+</vector>
